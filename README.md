@@ -1,10 +1,10 @@
-# Hi there, I'm Virat 👋  
+# Hi there, I'm Vipin 👋  
 
-**CSE Student | Full-Stack Developer***  
+**CSE Student | Web  Developer**
 
 💻 Passionate about **Full-Stack Web Development** and **Programming**  
 🌐 Exploring **Front-end & Back-end Development**, **JavaScript**, and **Modern Frameworks**  
-⚡ Focused on **Clean Code**, **Problem Solving**, and **Scalable Applications**  
+⚡ Focused on **Clean Code** And **Problem Solving**, 
 🔒 Learning basics of **Cybersecurity** to build secure and reliable solutions  
 
 ---
@@ -25,11 +25,7 @@ I enjoy crafting **responsive**, **user-friendly**, and **efficient** applicatio
 ## 🛠️ Tech Stack  
 
 - **Languages**: C, Python, Java 
-- **Web**: HTML, CSS, JavaScript + TypeScript, React, Node.js, Express, Tailwind
-- **Database**: MongoDB, SQLite
-- **Tools**: Git, GitHub, VS Code, Linux/Termux  
-- **Other**: Bash, Basics of Cybersecurity & Secure Coding Practices  
-
+- **Web**: HTML, CSS, JavaScript
 ---
 
 ## 📂 Current Focus  
@@ -42,9 +38,8 @@ I enjoy crafting **responsive**, **user-friendly**, and **efficient** applicatio
 
 ## 📫 Connect With Me  
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/shvirat)  
-- 📸 [Instagram](https://www.instagram.com/shvirat_)  
-- 🔍 [Personal Site](https://www.sharmavirat.in)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/vipin-verma-9581003a8)  
+- 📸 [Instagram](https://www.instagram.com/vipin_verma_703?utm_source=qr&igsh=MXZxNTE3M2JyN2l1Mw==)   
 
 ---
 
